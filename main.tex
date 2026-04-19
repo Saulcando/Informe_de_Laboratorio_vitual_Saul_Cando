@@ -1,0 +1,82 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+
+\raggedbottom
+
+\input{estilos}
+
+% ============================================
+% DATOS (COMPLETAR)
+% ============================================
+\newcommand{\NumeroInforme}{1}
+\newcommand{\NombrePractica}{Título de la práctica}
+\newcommand{\Asignatura}{xxxxxxx}
+\newcommand{\Semestre}{xxxxxxxx}
+\newcommand{\Carrera}{PEDAGOGÍA DE LAS CIENCIAS EXPERIMENTALES: MATEMÁTICAS Y LA FÍSICA}
+\newcommand{\Docente}{Mgs. / PhD. }
+\newcommand{\PeriodoAcademico}{2026-1S}
+\newcommand{\FechaEntrega}{dd/mm/yy}
+\newcommand{\ListaIntegrantes}{Apellidos y nombres de los estudiantes del grupo}
+\newcommand{\Correos}{correo1, correo2, correo n, sin el @unach.edu.ec}
+\newcommand{\TituloInforme}{\NombrePractica}
+\setcounter{secnumdepth}{3}
+\begin{document}
+
+\onecolumn
+\input{portada.tex}
+\clearpage
+
+\twocolumn[
+\vspace*{0cm} % opcional: ajusta altura del bloque inicial
+
+\begin{center}
+{\LARGE \textbf{\TituloInforme}\par}
+\vspace{0.3cm}
+{\small \ListaIntegrantes\par}
+{\small \textit{\{\Correos\}@unach.edu.ec}\par}
+\vspace{0.2cm}
+{\small \textbf{Docente de cátedra:} \Docente\par}
+\end{center}
+
+\input{secciones/01_resumen.tex}
+\vspace{1cm}
+]
+
+\section{Introducción}
+\input{secciones/02_introduccion.tex}
+
+\section{Metodología}
+\input{secciones/03_metodologia}
+
+\section{Resultados obtenidos}
+\input{secciones/04_resultados.tex}
+
+\section{Análisis y discusión}
+\input{secciones/05_analisis_discusion.tex}
+
+\section{Conclusiones}
+\input{secciones/06_conclusiones.tex}
+
+%\printbibliography[title={Referencias bibliográficas}]
+
+% REFERENCIAS
+%===============================================
+\bibliographystyle{apacite}
+\bibliography{referencias}
+
+\balance
+
+\cleardoublepage
+
+\clearpage      % Termina la página actual y limpia flotantes
+\onecolumn      % Cambia a una sola columna
+\appendix       % Activa numeración de anexos
+
+\begin{center}
+    A N E X O S 
+\end{center}
+
+\section{Anexo: Ficha de registro de datos}
+\input{secciones/07_anexos.tex}
+
+\section{Anexo: Guía de laboratorio}
+\end{document}

@@ -1,0 +1,118 @@
+\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{balance}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{fontawesome5}
+\tcbuselibrary{skins,breakable}
+\usepackage{csquotes}
+% Palatino (texto + matemáticas)
+\usepackage{newpxtext}
+\usepackage{newpxmath}
+
+% Márgenes / columnas
+\usepackage[a4paper,top=2cm,bottom=2.5cm,left=2cm,right=2cm,includefoot]{geometry}
+\setlength{\columnsep}{0.6cm}
+\setlength{\footskip}{30pt}
+
+% Interlineado (compacto)
+\usepackage{setspace}
+\setstretch{1.05}
+
+%Normas APA 7ma edición en figuras y tablas
+\renewcommand{\tablename}{Tabla}
+
+% Encabezado y pie de página
+% ==========================
+% ENCABEZADO
+% ==========================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Altura suficiente para el encabezado
+\setlength{\headheight}{45pt}
+
+\fancyhead[C]{%
+\begin{minipage}[c]{0.45\textwidth}
+    \raisebox{3pt}{\includegraphics[height=32pt]{figuras/encabezado.png}}
+\end{minipage}
+\begin{minipage}[c]{0.52\textwidth}
+    \centering
+    \footnotesize
+    \textbf{Informe de laboratorio N°\,\NumeroInforme}\\
+    \Carrera
+\end{minipage}
+}
+
+% Número de página abajo centrado
+\fancyfoot[C]{\footnotesize\thepage}
+
+% Figuras / Tablas (APA)
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{caption}
+\usepackage{tabularx}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\tablename}{Tabla}
+\captionsetup[table]{
+labelfont=bf,
+textfont=it,
+labelsep=newline
+}
+\captionsetup[figure]{
+labelfont=bf,
+textfont=it,
+labelsep=newline
+}
+\usepackage{adjustbox}
+\newcommand{\TablaColumna}[2]{%
+\begin{table}[H]
+\centering
+\caption{#1}
+\begin{adjustbox}{max width=\columnwidth}
+#2
+\end{adjustbox}
+\end{table}
+}
+
+\addto\captionsspanish{
+\renewcommand{\tablename}{Tabla}
+}
+\renewcommand{\figurename}{Figura}
+
+% Coma decimal
+\usepackage{siunitx}
+\sisetup{output-decimal-marker={,},detect-all}
+
+% Matemática
+\usepackage{amsmath}
+
+% Links
+\usepackage[hidelinks]{hyperref}
+\usepackage{apacite}
+% Bibliografía APA 7
+% \usepackage[
+%  backend=biber,
+%  style=apa,
+%  sortcites=true,
+%  doi=true,
+%  url=true,
+%  isbn=false,
+%  language=spanish
+% ]{biblatex}
+% \addbibresource{referencias.bib}
+
+% Títulos / numeración
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+\setcounter{secnumdepth}{2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}

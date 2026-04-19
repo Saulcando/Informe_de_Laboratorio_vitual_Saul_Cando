@@ -1,0 +1,86 @@
+\begin{titlepage}
+\thispagestyle{empty}
+
+\begin{center}
+
+\vspace*{1cm}
+
+\IfFileExists{figuras/sello.jpg}{
+    \includegraphics[width=3cm]{figuras/sello.jpg}
+}{
+    \fbox{\rule{0pt}{3cm}\rule{3cm}{0pt}}
+}
+
+\vspace{1cm}
+
+% --------------------------
+% UNIVERSIDAD
+% --------------------------
+{\Large \textbf{UNIVERSIDAD NACIONAL DE CHIMBORAZO}}
+
+\vspace{0.3cm}
+
+{\large FACULTAD DE CIENCIAS DE LA EDUCACIÓN, HUMANAS Y TECNOLOGÍAS}
+
+\vspace{0.3cm}
+
+{\normalsize \Carrera}
+
+\vspace{1.3cm}
+
+% --------------------------
+% INFORME
+% --------------------------
+{\large \textbf{INFORME DE LABORATORIO N° \NumeroInforme}}
+
+\end{center}
+
+% línea superior
+\noindent\rule{\textwidth}{0.1pt}
+
+\noindent
+\parbox[c][1cm][c]{\textwidth}{
+\centering
+\Large\textbf{\NombrePractica}
+}
+
+% línea inferior
+\noindent\rule{\textwidth}{0.1pt}
+
+\vspace{1cm}
+% --------------------------
+% DATOS
+% --------------------------
+\textit{Integrantes:}
+
+\ListaIntegrantes
+
+\vspace{0.7cm}
+
+\textit{Docente:}
+
+\Docente
+
+\vspace{0.4cm}
+
+\textit{Asignatura:}
+
+\Asignatura
+
+\vspace{0.4cm}
+
+\textit{Semestre:}
+
+\Semestre
+
+\vfill
+
+\begin{center}
+
+Período académico:
+
+\PeriodoAcademico
+
+\end{center}
+
+\end{titlepage}
