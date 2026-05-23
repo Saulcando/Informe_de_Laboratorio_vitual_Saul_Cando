@@ -1,0 +1,387 @@
+Los ensayos realizados confirmaron la relación directa entre la altura de la columna de líquido y la velocidad de salida del fluido. A medida que la altura disminuyó, la velocidad experimental también se redujo, mostrando una concordancia significativa con los valores teóricos calculados mediante el Teorema de Torricelli.  
+
+Los errores porcentuales registrados oscilaron entre $0.00\%$ y $3.72\%$, lo que evidencia un alto nivel de precisión en el experimento. En particular, el ensayo con $h = 0.12 \, m$ presentó una coincidencia exacta entre la velocidad teórica y la experimental, mientras que las pequeñas discrepancias en otros ensayos se atribuyen a factores como turbulencia, contracción de la vena líquida y errores de medición manual.
+
+\subsection{Tablas de datos}
+
+\begin{table}[H]
+\centering
+\caption{Datos del experimento}
+\scriptsize
+\renewcommand{\arraystretch}{1.2}
+
+\resizebox{\columnwidth}{!}{%
+
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline
+
+\textbf{No.} & h(m) & V($m^3$) & t(s) & A($m^2$) & $v_{\text{exp}}(\frac{m}{s})$ & $v_{\text{teo}}(\frac{m}{s})$ & Error \\
+
+\hline
+
+1 & 0.18 & $4.2x10^{-5}$ & 3.15 & $7.07x10^{-6}$ & 1.89 & 1.88 & 0.54 \\
+\hline
+2 & 0.15 & $5.3x10^{-5}$  & 4.33 & $7.07x10^{-6}$ & 1.73 & 1.72 & 0.58 \\
+\hline
+3 & 0.12 & $4.2x10^{-5}$  & 3.88 & $7.07x10^{-6}$ & 1.53 & 1.53 & 0 \\
+\hline
+4 & 0.09 & $3.8x10^{-5}$ & 4.05 & $7.07x10^{-6}$ & 1.33 & 1.33 & 0 \\
+\hline
+5 & 0.06 & $2.5x10^{-5}$ & 3.25 & $7.07x10^{-6}$ & 1.09 & 1.08 & 0.93 \\
+\hline
+
+\end{tabular}%
+}
+
+\end{table}
+\subsection{Cálculos}
+    \begin{itemize}
+        \item Velocidad experimental:
+        \[
+        v_{exp} = \frac{V}{A \cdot t}
+        \]
+
+        \item Velocidad teórica:
+        \[
+        v_{teo} = \sqrt{2gh}
+        \]
+
+        \item Error porcentual:
+        \[
+        \% \, \text{error} =
+        \frac{|v_{exp} - v_{teo}|}{v_{teo}} \times 100
+        \]
+    \end{itemize}
+\subsection*{Ensayo 1: Altura $h = 0.18$ m}
+
+\textbf{Velocidad experimental}
+
+\[
+v_{exp} = \frac{V}{A \cdot t}
+\]
+
+\[
+v_{exp} =
+\frac{4.2 \times 10^{-5} \, \text{m}^3}
+{(7.07 \times 10^{-6} \, \text{m}^2)(3.05 \, \text{s})}
+\]
+
+\[
+v_{exp} =
+\frac{4.2 \times 10^{-5} \, \text{m}^3}
+{2.156 \times 10^{-5} \, \text{m}^2 \cdot \text{s}}
+\]
+
+\[
+\boxed{v_{exp} = 1.95 \, \text{m/s}}
+\]
+
+
+\textbf{Velocidad teórica}
+
+\[
+v_{teo} = \sqrt{2gh}
+\]
+
+\[
+v_{teo} =
+\sqrt{2(9.8 \, \text{m/s}^2)(0.18 \, \text{m})}
+\]
+
+\[
+v_{teo} =
+\sqrt{3.528 \, \text{m}^2/\text{s}^2}
+\]
+
+\[
+\boxed{v_{teo} = 1.88 \, \text{m/s}}
+\]
+
+
+\textbf{Error porcentual}
+
+\[
+\% \, \text{error} =
+\frac{|1.95 - 1.88|}{1.88} \times 100
+\]
+
+\[
+\% \, \text{error} =
+\frac{0.07}{1.88} \times 100
+\]
+
+\[
+\boxed{\% \, \text{error} = 3.72\%}
+\]
+
+
+
+% ------------------------
+% Ensayo 2
+% ------------------------
+
+\subsection*{Ensayo 2: Altura $h = 0.15$ m}
+
+\textbf{Velocidad experimental}
+
+\[
+v_{exp} = \frac{V}{A \cdot t}
+\]
+
+\[
+v_{exp} =
+\frac{5.3 \times 10^{-5} \, \text{m}^3}
+{(7.07 \times 10^{-6} \, \text{m}^2)(4.33 \, \text{s})}
+\]
+
+\[
+v_{exp} =
+\frac{5.3 \times 10^{-5} \, \text{m}^3}
+{3.061 \times 10^{-5} \, \text{m}^2 \cdot \text{s}}
+\]
+
+\[
+\boxed{v_{exp} = 1.73 \, \text{m/s}}
+\]
+
+
+\textbf{Velocidad teórica}
+
+\[
+v_{teo} = \sqrt{2gh}
+\]
+
+\[
+v_{teo} =
+\sqrt{2(9.8 \, \text{m/s}^2)(0.15 \, \text{m})}
+\]
+
+\[
+v_{teo} =
+\sqrt{2.94 \, \text{m}^2/\text{s}^2}
+\]
+
+\[
+\boxed{v_{teo} = 1.72 \, \text{m/s}}
+\]
+
+
+\textbf{Error porcentual}
+
+\[
+\% \, \text{error} =
+\frac{|1.73 - 1.72|}{1.72} \times 100
+\]
+
+\[
+\% \, \text{error} =
+\frac{0.01}{1.72} \times 100
+\]
+
+\[
+\boxed{\% \, \text{error} = 0.57\%}
+\]
+
+
+
+% ------------------------
+% Ensayo 3
+% ------------------------
+
+\subsection*{Ensayo 3: Altura $h = 0.12$ m}
+
+\textbf{Velocidad experimental}
+
+\[
+v_{exp} = \frac{V}{A \cdot t}
+\]
+
+\[
+v_{exp} =
+\frac{4.2 \times 10^{-5} \, \text{m}^3}
+{(7.07 \times 10^{-6} \, \text{m}^2)(3.88 \, \text{s})}
+\]
+
+\[
+v_{exp} =
+\frac{4.2 \times 10^{-5} \, \text{m}^3}
+{2.743 \times 10^{-5} \, \text{m}^2 \cdot \text{s}}
+\]
+
+\[
+\boxed{v_{exp} = 1.53 \, \text{m/s}}
+\]
+
+
+\textbf{Velocidad teórica}
+
+\[
+v_{teo} = \sqrt{2gh}
+\]
+
+\[
+v_{teo} =
+\sqrt{2(9.8 \, \text{m/s}^2)(0.12 \, \text{m})}
+\]
+
+\[
+v_{teo} =
+\sqrt{2.352 \, \text{m}^2/\text{s}^2}
+\]
+
+\[
+\boxed{v_{teo} = 1.53 \, \text{m/s}}
+\]
+
+
+\textbf{Error porcentual}
+
+\[
+\% \, \text{error} =
+\frac{|1.53 - 1.53|}{1.53} \times 100
+\]
+
+\[
+\% \, \text{error} =
+\frac{0}{1.53} \times 100
+\]
+
+\[
+\boxed{\% \, \text{error} = 0\%}
+\]
+
+
+
+% ------------------------
+% Ensayo 4
+% ------------------------
+
+\subsection*{Ensayo 4: Altura $h = 0.09$ m}
+
+\textbf{Velocidad experimental}
+
+\[
+v_{exp} = \frac{V}{A \cdot t}
+\]
+
+\[
+v_{exp} =
+\frac{3.8 \times 10^{-5} \, \text{m}^3}
+{(7.07 \times 10^{-6} \, \text{m}^2)(4.38 \, \text{s})}
+\]
+
+\[
+v_{exp} =
+\frac{3.8 \times 10^{-5} \, \text{m}^3}
+{3.097 \times 10^{-5} \, \text{m}^2 \cdot \text{s}}
+\]
+
+\[
+\boxed{v_{exp} = 1.30 \, \text{m/s}}
+\]
+
+
+\textbf{Velocidad teórica}
+
+\[
+v_{teo} = \sqrt{2gh}
+\]
+
+\[
+v_{teo} =
+\sqrt{2(9.8 \, \text{m/s}^2)(0.09 \, \text{m})}
+\]
+
+\[
+v_{teo} =
+\sqrt{1.764 \, \text{m}^2/\text{s}^2}
+\]
+
+\[
+\boxed{v_{teo} = 1.33 \, \text{m/s}}
+\]
+
+
+\textbf{Error porcentual}
+
+\[
+\% \, \text{error} =
+\frac{|1.30 - 1.33|}{1.33} \times 100
+\]
+
+\[
+\% \, \text{error} =
+\frac{0.03}{1.33} \times 100
+\]
+
+\[
+\boxed{\% \, \text{error} = 2.3\%}
+\]
+
+
+
+% ------------------------
+% Ensayo 5
+% ------------------------
+
+\subsection*{Ensayo 5: Altura $h = 0.06$ m}
+
+\textbf{Velocidad experimental}
+
+\[
+v_{exp} = \frac{V}{A \cdot t}
+\]
+
+\[
+v_{exp} =
+\frac{2.5 \times 10^{-5} \, \text{m}^3}
+{(7.07 \times 10^{-6} \, \text{m}^2)(3.05 \, \text{s})}
+\]
+
+\[
+v_{exp} =
+\frac{2.5 \times 10^{-5} \, \text{m}^3}
+{2.156 \times 10^{-5} \, \text{m}^2 \cdot \text{s}}
+\]
+
+\[
+\boxed{v_{exp} = 1.15 \, \text{m/s}}
+\]
+
+
+\textbf{Velocidad teórica}
+
+\[
+v_{teo} = \sqrt{2gh}
+\]
+
+\[
+v_{teo} =
+\sqrt{2(9.8 \, \text{m/s}^2)(0.06 \, \text{m})}
+\]
+
+\[
+v_{teo} =
+\sqrt{1.176 \, \text{m}^2/\text{s}^2}
+\]
+
+\[
+\boxed{v_{teo} = 1.12 \, \text{m/s}}
+\]
+
+
+\textbf{Error porcentual}
+
+\[
+\% \, \text{error} =
+\frac{|1.15 - 1.12|}{1.12} \times 100
+\]
+
+\[
+\% \, \text{error} =
+\frac{0.03}{1.12} \times 100
+\]
+
+\[
+\boxed{\% \, \text{error} = 2.6\%}
+\]

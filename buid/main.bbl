@@ -1,0 +1,82 @@
+\begin{thebibliography}{}
+
+\bibitem [\protect \citeauthoryear {%
+Fox%
+, McDonald%
+\BCBL {}\ \BBA {} Pritchard%
+}{%
+Fox%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2015}}%
+}]{%
+fox2015}
+\APACinsertmetastar {%
+fox2015}%
+\begin{APACrefauthors}%
+Fox, R\BPBI W.%
+, McDonald, A\BPBI T.%
+\BCBL {}\ \BBA {} Pritchard, P\BPBI J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{2015}.
+\newblock
+\APACrefbtitle {Introducción a la mecánica de fluidos} {Introducción a la
+  mecánica de fluidos}.
+\newblock
+\APACaddressPublisher{México}{Wiley}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Serway%
+\ \BBA {} Jewett%
+}{%
+Serway%
+\ \BBA {} Jewett%
+}{%
+{\protect \APACyear {2014}}%
+}]{%
+serway2014}
+\APACinsertmetastar {%
+serway2014}%
+\begin{APACrefauthors}%
+Serway, R\BPBI A.%
+\BCBT {}\ \BBA {} Jewett, J\BPBI W.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{2014}.
+\newblock
+\APACrefbtitle {Física para ciencias e ingeniería} {Física para ciencias e
+  ingeniería}.
+\newblock
+\APACaddressPublisher{México}{Cengage Learning}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Çengel%
+\ \BBA {} Cimbala%
+}{%
+Çengel%
+\ \BBA {} Cimbala%
+}{%
+{\protect \APACyear {2018}}%
+}]{%
+cengel2018}
+\APACinsertmetastar {%
+cengel2018}%
+\begin{APACrefauthors}%
+Çengel, Y\BPBI A.%
+\BCBT {}\ \BBA {} Cimbala, J\BPBI M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{2018}.
+\newblock
+\APACrefbtitle {Mecánica de fluidos: fundamentos y aplicaciones} {Mecánica de
+  fluidos: fundamentos y aplicaciones}.
+\newblock
+\APACaddressPublisher{Ciudad de México}{McGraw-Hill}.
+\PrintBackRefs{\CurrentBib}
+
+\end{thebibliography}

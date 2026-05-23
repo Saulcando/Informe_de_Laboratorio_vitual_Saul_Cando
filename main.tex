@@ -7,16 +7,16 @@
 % ============================================
 % DATOS (COMPLETAR)
 % ============================================
-\newcommand{\NumeroInforme}{1}
-\newcommand{\NombrePractica}{Título de la práctica}
-\newcommand{\Asignatura}{xxxxxxx}
-\newcommand{\Semestre}{xxxxxxxx}
+\newcommand{\NumeroInforme}{4}
+\newcommand{\NombrePractica}{Teorema de Torricelli}
+\newcommand{\Asignatura}{Mecánica de fluidos, oscilaciones y ondas}
+\newcommand{\Semestre}{Cuarto}
 \newcommand{\Carrera}{PEDAGOGÍA DE LAS CIENCIAS EXPERIMENTALES: MATEMÁTICAS Y LA FÍSICA}
-\newcommand{\Docente}{Mgs. / PhD. }
+\newcommand{\Docente}{Dra. Narcisa Sánchez}
 \newcommand{\PeriodoAcademico}{2026-1S}
-\newcommand{\FechaEntrega}{dd/mm/yy}
-\newcommand{\ListaIntegrantes}{Apellidos y nombres de los estudiantes del grupo}
-\newcommand{\Correos}{correo1, correo2, correo n, sin el @unach.edu.ec}
+\newcommand{\FechaEntrega}{20/05/26}
+\newcommand{\ListaIntegrantes}{Cando Cando Elber Saúl}
+\newcommand{\Correos}{elber.cando@unach.edu.ec}
 \newcommand{\TituloInforme}{\NombrePractica}
 \setcounter{secnumdepth}{3}
 \begin{document}
@@ -32,38 +32,37 @@
 {\LARGE \textbf{\TituloInforme}\par}
 \vspace{0.3cm}
 {\small \ListaIntegrantes\par}
-{\small \textit{\{\Correos\}@unach.edu.ec}\par}
+{\small \textit{\Correos}\par}
 \vspace{0.2cm}
 {\small \textbf{Docente de cátedra:} \Docente\par}
 \end{center}
 
-\input{secciones/01_resumen.tex}
+\input{secciones/Resumen.tex}
 \vspace{1cm}
 ]
 
 \section{Introducción}
-\input{secciones/02_introduccion.tex}
+\input{secciones/01_introduccion.tex}
 
 \section{Metodología}
-\input{secciones/03_metodologia}
+\input{secciones/02_metodologia.tex}
 
 \section{Resultados obtenidos}
-\input{secciones/04_resultados.tex}
+\input{secciones/03_resultados.tex}
 
 \section{Análisis y discusión}
-\input{secciones/05_analisis_discusion.tex}
+\input{secciones/04_analisis_discusion.tex}
 
 \section{Conclusiones}
-\input{secciones/06_conclusiones.tex}
+\input{secciones/05_conclusiones.tex}
 
 %\printbibliography[title={Referencias bibliográficas}]
 
 % REFERENCIAS
 %===============================================
+\balance
 \bibliographystyle{apacite}
 \bibliography{referencias}
-
-\balance
 
 \cleardoublepage
 
@@ -76,7 +75,11 @@
 \end{center}
 
 \section{Anexo: Ficha de registro de datos}
-\input{secciones/07_anexos.tex}
+\input{secciones/06_anexos.tex}
 
 \section{Anexo: Guía de laboratorio}
+\input{secciones/07_anexos_guia_lab.tex}
+
+\end{itemize}
+
 \end{document}
