@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.19)  22 MAY 2026 23:55
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.19)  2 JUN 2026 13:36
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1037,7 +1037,7 @@ File: spanish.apc 2013/07/21 v6.03 apacite language file
 LaTeX Info: Redefining \BPBI on input line 138.
 LaTeX Info: Redefining \BHBI on input line 139.
 ) (portada.tex
-<figuras/sello.jpg, id=113, 226.8475pt x 223.83624pt>
+<figuras/sello.jpg, id=137, 226.8475pt x 223.83624pt>
 File: figuras/sello.jpg Graphic file (type jpg)
 <use figuras/sello.jpg>
 Package pdftex.def Info: figuras/sello.jpg  used on input line 12.
@@ -1098,259 +1098,318 @@ LaTeX Font Info:    Font shape `T1/zpltlf/b/n' will be
 LaTeX Font Info:    Font shape `T1/zpltlf/b/n' will be
 (Font)              scaled to size 10.0pt on input line 5.
 ) (secciones/01_introduccion.tex
-<figuras/encabezado.png, id=123, 621.07031pt x 124.21407pt>
-File: figuras/encabezado.png Graphic file (type png)
-<use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 27.
-(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
-LaTeX Font Info:    Font shape `T1/zpltlf/m/n' will be
-(Font)              scaled to size 8.0pt on input line 27.
-LaTeX Font Info:    Font shape `T1/zpltlf/b/n' will be
-(Font)              scaled to size 8.0pt on input line 27.
-LaTeX Font Info:    Font shape `TS1/zpltlf/b/n' will be
-(Font)              scaled to size 8.0pt on input line 27.
-
-pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.27 
-      [1{C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc}
-
-
- <./figuras/encabezado.png>]) (secciones/02_metodologia.tex
-File: figuras/encabezado.png Graphic file (type png)
-<use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 11.
-(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [2]
-Underfull \hbox (badness 1527) in paragraph at lines 22--22
-\T1/zpltlf/m/n/10 ti-co de 250
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 24--24
-[]|\T1/zpltlf/m/n/10 Pinza uni-
- []
-
-
-Underfull \hbox (badness 1496) in paragraph at lines 24--24
-\T1/zpltlf/m/n/10 ver-sal de 4
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 24--25
-[]|\T1/zpltlf/m/n/10 Estructura pa-ra
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 24--25
-\T1/zpltlf/m/n/10 mon-ta-je ex-pe-ri-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 26--26
-[]|\T1/zpltlf/m/n/10 Tapón pe-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 26--26
-\T1/zpltlf/m/n/10 que-ño de
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 28--28
-[]|\T1/zpltlf/m/n/10 Varilla so-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 28--28
-\T1/zpltlf/m/n/10 por-te de
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 30--30
-[]|\T1/zpltlf/m/n/10 Frasco de
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 30--31
-[]|\T1/zpltlf/m/n/10 Recipiente pa-ra
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 32--33
-[]|\T1/zpltlf/m/n/10 Instrumento de
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 34--34
-[]|\T1/zpltlf/m/n/10 Tubo de
- []
-
-
-Underfull \hbox (badness 5490) in paragraph at lines 34--34
-\T1/zpltlf/m/n/10 vi-drio pa-ra
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 34--34
-\T1/zpltlf/m/n/10 fras-co de
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 36--36
-[]|\T1/zpltlf/m/n/10 Varillas de
- []
-
-
-Underfull \hbox (badness 3579) in paragraph at lines 36--36
-\T1/zpltlf/m/n/10 cm que se
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 36--36
-\T1/zpltlf/m/n/10 ator-ni-llan
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 38--39
-[]|\T1/zpltlf/m/n/10 Soporte pa-ra el
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 38--39
-\T1/zpltlf/m/n/10 mon-ta-je ex-pe-ri-
- []
-
-<figuras/esquema.jpeg, id=147, 1606.0pt x 1208.515pt>
-File: figuras/esquema.jpeg Graphic file (type jpg)
-<use figuras/esquema.jpeg>
-Package pdftex.def Info: figuras/esquema.jpeg  used on input line 49.
-(pdftex.def)             Requested size: 163.31804pt x 122.88702pt.
-LaTeX Font Info:    Font shape `TS1/zpltlf/m/n' will be
-(Font)              scaled to size 10.0pt on input line 74.
-File: figuras/encabezado.png Graphic file (type png)
-<use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 78.
-(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
-[3{C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/enc/dvips/newpx/px-lms.enc} <./figuras/esquema.jpeg>]
-LaTeX Font Info:    Font shape `T1/zpltlf/m/n' will be
-(Font)              scaled to size 7.3pt on input line 105.
-LaTeX Font Info:    Font shape `T1/zpltlf/m/n' will be
-(Font)              scaled to size 5.5pt on input line 105.
-) (secciones/03_resultados.tex
-LaTeX Font Info:    Font shape `T1/zpltlf/m/n' will be
-(Font)              scaled to size 7.0pt on input line 10.
-LaTeX Font Info:    Font shape `T1/zpltlf/b/n' will be
-(Font)              scaled to size 7.0pt on input line 34.
-File: figuras/encabezado.png Graphic file (type png)
-<use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 59.
-(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [4]
-File: figuras/encabezado.png Graphic file (type png)
-<use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 242.
-(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [5]) (secciones/04_analisis_discusion.tex
-File: figuras/encabezado.png Graphic file (type png)
-<use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 4.
-(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [6]
+<figuras/encabezado.png, id=159, 621.07031pt x 124.21407pt>
 File: figuras/encabezado.png Graphic file (type png)
 <use figuras/encabezado.png>
 Package pdftex.def Info: figuras/encabezado.png  used on input line 33.
 (pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [7]) (secciones/05_conclusiones.tex) (c:\Users\saulc\OneDrive\Escritorio\Informe_de_Laboratorio_vitual_Saul_Cando\buid\main.bbl)
+LaTeX Font Info:    Font shape `T1/zpltlf/m/n' will be
+(Font)              scaled to size 8.0pt on input line 33.
+LaTeX Font Info:    Font shape `T1/zpltlf/b/n' will be
+(Font)              scaled to size 8.0pt on input line 33.
+LaTeX Font Info:    Font shape `TS1/zpltlf/b/n' will be
+(Font)              scaled to size 8.0pt on input line 33.
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.33 
+      [1
+
+
+{C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc} <./figuras/encabezado.png>]) (secciones/02_metodologia.tex
+Underfull \hbox (badness 10000) in paragraph at lines 16--16
+[]|\T1/zpltlf/m/n/10 Esfera con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--16
+\T1/zpltlf/m/n/10 sus-pen-sión
+ []
+
+
+Underfull \hbox (badness 2671) in paragraph at lines 16--17
+[]|\T1/zpltlf/m/n/10 Utilizada pa-ra el
+ []
+
+
+Underfull \hbox (badness 7308) in paragraph at lines 18--19
+[]|\T1/zpltlf/m/n/10 Instrumento pa-ra
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 20--20
+[]|\T1/zpltlf/m/n/10 Base trian-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 20--21
+[]|\T1/zpltlf/m/n/10 Soporte pa-ra el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 20--21
+\T1/zpltlf/m/n/10 mon-ta-je ex-pe-ri-
+ []
+
+
+Underfull \hbox (badness 1715) in paragraph at lines 22--23
+[]|\T1/zpltlf/m/n/10 Elementos de so-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 22--23
+\T1/zpltlf/m/n/10 por-te es-truc-tu-ral
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+[]|\T1/zpltlf/m/n/10 Gancho de
+ []
+
+
+Underfull \hbox (badness 7308) in paragraph at lines 28--29
+[]|\T1/zpltlf/m/n/10 Instrumento pa-ra
+ []
+
+<figuras/esquema.png, id=174, 151.56625pt x 292.09125pt>
+File: figuras/esquema.png Graphic file (type png)
+<use figuras/esquema.png>
+Package pdftex.def Info: figuras/esquema.png  used on input line 39.
+(pdftex.def)             Requested size: 163.31804pt x 314.74518pt.
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 42.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+[2{C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/enc/dvips/newpx/px-lms.enc}]
+LaTeX Font Info:    Font shape `TS1/zpltlf/m/n' will be
+(Font)              scaled to size 10.0pt on input line 47.
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 84.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+ [3 <./figuras/esquema.png>]) (secciones/03_resultados.tex
+LaTeX Font Info:    Font shape `TS1/zpltlf/b/n' will be
+(Font)              scaled to size 10.0pt on input line 63.
+<figuras/grafica1.png, id=188, 438.63875pt x 367.3725pt>
+File: figuras/grafica1.png Graphic file (type png)
+<use figuras/grafica1.png>
+Package pdftex.def Info: figuras/grafica1.png  used on input line 83.
+(pdftex.def)             Requested size: 163.31804pt x 136.78334pt.
+<figuras/grafica2.png, id=189, 515.9275pt x 357.335pt>
+File: figuras/grafica2.png Graphic file (type png)
+<use figuras/grafica2.png>
+Package pdftex.def Info: figuras/grafica2.png  used on input line 107.
+(pdftex.def)             Requested size: 163.31804pt x 113.11182pt.
+LaTeX Info: Symbol \texttwosuperior not provided by
+            font family zpltlf in TS1 encoding.
+            Default family used instead on input line 110.
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 113.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+ [4 <./figuras/grafica1.png>]
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 161.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+ [5 <./figuras/grafica2.png>]
+LaTeX Font Info:    Font shape `T1/zpltlf/b/n' will be
+(Font)              scaled to size 7.3pt on input line 180.
+LaTeX Font Info:    Font shape `T1/zpltlf/b/n' will be
+(Font)              scaled to size 5.5pt on input line 180.
+LaTeX Font Info:    Font shape `T1/zpltlf/m/n' will be
+(Font)              scaled to size 7.3pt on input line 191.
+LaTeX Font Info:    Font shape `T1/zpltlf/m/n' will be
+(Font)              scaled to size 5.5pt on input line 191.
+) (secciones/04_analisis_discusion.tex
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 15.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+ [6]) (secciones/05_conclusiones.tex
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 9.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+ [7]) (c:\Users\saulc\OneDrive\Escritorio\Informe_de_Laboratorio_vitual_Saul_Cando\buid\main.bbl
+LaTeX Font Info:    Trying to load font information for T1+npxtt on input line 25.
+ (C:\Users\saulc\AppData\Roaming\MiKTeX\tex/latex/newpx\t1npxtt.fd
+File: t1npxtt.fd 2000/12/14 v1.0
+)
+LaTeX Font Info:    Font shape `T1/npxtt/m/n' will be
+(Font)              scaled to size 10.0pt on input line 25.
+LaTeX Font Info:    Font shape `T1/npxtt/m/n' will be
+(Font)              scaled to size 7.3pt on input line 25.
+LaTeX Font Info:    Font shape `T1/npxtt/m/n' will be
+(Font)              scaled to size 5.5pt on input line 25.
+
+Underfull \hbox (badness 1057) in paragraph at lines 14--30
+\T1/zpltlf/m/it/10 de la ace-le-ra-ción de la gra-ve-dad.  \T1/zpltlf/m/n/10 Des-car-ga-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14--30
+\T1/zpltlf/m/n/10 do de []$\T1/npxtt/m/n/10 https :// www [] .researchgate [] .net /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14--30
+\T1/npxtt/m/n/10 publication / 325578776 [] []PENDULO [] []SIMPLE []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14--30
+[]\T1/npxtt/m/n/10 DETERMINACION [] []DE [] []LA [] []ACELERACION [] []DE [] []LA []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 42--56
+\T1/zpltlf/m/n/10 de []$\T1/npxtt/m/n/10 https :// www [] .sc [] .ehu [] .es / sbweb / fisica /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 42--56
+\T1/npxtt/m/n/10 dinamica / trabajo / pendulo / pendulo [] .htm$[]
+ []
+
+
+Underfull \hbox (badness 3792) in paragraph at lines 70--87
+[]\T1/zpltlf/m/n/10 Hernández, A., Mon-ca-da, L., y Gon-zá-lez, E.
+ []
+
+
+Underfull \hbox (badness 2277) in paragraph at lines 70--87
+\T1/zpltlf/m/n/10 (2017).  \T1/zpltlf/m/it/10 Pén-du-lo sim-ple. ma-nual de prác-ti-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 70--87
+[]$\T1/npxtt/m/n/10 https :// moodle [] .uneg [] .edu [] .ve / pluginfile []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 70--87
+\T1/npxtt/m/n/10 .php / 143385 / mod [] []resource / content / 1 /
+ []
+
+)
 File: figuras/encabezado.png Graphic file (type png)
 <use figuras/encabezado.png>
 Package pdftex.def Info: figuras/encabezado.png  used on input line 67.
 (pdftex.def)             Requested size: 159.9961pt x 32.0pt.
  [8] (secciones/06_anexos.tex
-<figuras/CALCULOS.jpeg, id=180, 1043.9pt x 782.925pt>
-File: figuras/CALCULOS.jpeg Graphic file (type jpg)
-<use figuras/CALCULOS.jpeg>
-Package pdftex.def Info: figuras/CALCULOS.jpeg  used on input line 3.
-(pdftex.def)             Requested size: 266.03474pt x 199.52974pt.
-<figuras/MONTAJE.jpeg, id=181, 1043.9pt x 782.925pt>
-File: figuras/MONTAJE.jpeg Graphic file (type jpg)
-<use figuras/MONTAJE.jpeg>
-Package pdftex.def Info: figuras/MONTAJE.jpeg  used on input line 10.
-(pdftex.def)             Requested size: 266.03474pt x 199.52974pt.
-<figuras/PROCEDIMIENTO.jpeg, id=182, 1606.0pt x 1208.515pt>
-File: figuras/PROCEDIMIENTO.jpeg Graphic file (type jpg)
-<use figuras/PROCEDIMIENTO.jpeg>
-Package pdftex.def Info: figuras/PROCEDIMIENTO.jpeg  used on input line 17.
-(pdftex.def)             Requested size: 266.03474pt x 200.1893pt.
+<figuras/foto1.jpg, id=229, 1606.0pt x 1204.5pt>
+File: figuras/foto1.jpg Graphic file (type jpg)
+<use figuras/foto1.jpg>
+Package pdftex.def Info: figuras/foto1.jpg  used on input line 4.
+(pdftex.def)             Requested size: 266.03474pt x 199.52423pt.
+<figuras/foto2.jpg, id=230, 1204.5pt x 1606.0pt>
+File: figuras/foto2.jpg Graphic file (type jpg)
+<use figuras/foto2.jpg>
+Package pdftex.def Info: figuras/foto2.jpg  used on input line 11.
+(pdftex.def)             Requested size: 241.84843pt x 322.44409pt.
+) (secciones/07_anexos_guia_lab.tex
+<figuras/lab1.jpg, id=231, 2182.1525pt x 3083.52pt>
+File: figuras/lab1.jpg Graphic file (type jpg)
+<use figuras/lab1.jpg>
+Package pdftex.def Info: figuras/lab1.jpg  used on input line 4.
+(pdftex.def)             Requested size: 435.32422pt x 615.14041pt.
 File: figuras/encabezado.png Graphic file (type png)
 <use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 21.
+Package pdftex.def Info: figuras/encabezado.png  used on input line 7.
 (pdftex.def)             Requested size: 159.9961pt x 32.0pt.
  [9
 
 
 
- <./figuras/CALCULOS.jpeg> <./figuras/MONTAJE.jpeg>]
-<figuras/GRUPO 1.jpeg, id=189, 1606.0pt x 1208.515pt>
-File: figuras/GRUPO 1.jpeg Graphic file (type jpg)
-<use figuras/GRUPO 1.jpeg>
-Package pdftex.def Info: figuras/GRUPO 1.jpeg  used on input line 24.
-(pdftex.def)             Requested size: 266.03474pt x 200.1893pt.
-) (secciones/07_anexos_guia_lab.tex
-<figuras/guia1.jpg, id=190, 1244.65pt x 1927.2pt>
-File: figuras/guia1.jpg Graphic file (type jpg)
-<use figuras/guia1.jpg>
-Package pdftex.def Info: figuras/guia1.jpg  used on input line 4.
-(pdftex.def)             Requested size: 435.32422pt x 674.05962pt.
+ <./figuras/foto1.jpg> <./figuras/foto2.jpg>]
+<figuras/lab2.jpg, id=238, 2251.41125pt x 3176.86874pt>
+File: figuras/lab2.jpg Graphic file (type jpg)
+<use figuras/lab2.jpg>
+Package pdftex.def Info: figuras/lab2.jpg  used on input line 11.
+(pdftex.def)             Requested size: 435.32422pt x 614.22739pt.
 File: figuras/encabezado.png Graphic file (type png)
 <use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 7.
+Package pdftex.def Info: figuras/encabezado.png  used on input line 14.
 (pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [10 <./figuras/PROCEDIMIENTO.jpeg> <./figuras/GRUPO 1.jpeg>]
-File: figuras/encabezado.png Graphic file (type png)
-<use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 7.
-(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [11]
-Overfull \vbox (55.36557pt too high) has occurred while \output is active []
-
-File: figuras/encabezado.png Graphic file (type png)
-<use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 7.
-(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [12 <./figuras/guia1.jpg>]
-<figuras/guia2.jpg, id=207, 1175.39125pt x 1745.52126pt>
-File: figuras/guia2.jpg Graphic file (type jpg)
-<use figuras/guia2.jpg>
-Package pdftex.def Info: figuras/guia2.jpg  used on input line 11.
-(pdftex.def)             Requested size: 435.32422pt x 646.47198pt.
-<figuras/guia3.jpg, id=208, 1319.93124pt x 1867.97874pt>
-File: figuras/guia3.jpg Graphic file (type jpg)
-<use figuras/guia3.jpg>
-Package pdftex.def Info: figuras/guia3.jpg  used on input line 18.
-(pdftex.def)             Requested size: 435.32422pt x 616.06436pt.
+ [10 <./figuras/lab1.jpg>]
+<figuras/lab3.jpg, id=244, 2164.085pt x 3061.4375pt>
+File: figuras/lab3.jpg Graphic file (type jpg)
+<use figuras/lab3.jpg>
+Package pdftex.def Info: figuras/lab3.jpg  used on input line 18.
+(pdftex.def)             Requested size: 435.32422pt x 615.8269pt.
 File: figuras/encabezado.png Graphic file (type png)
 <use figuras/encabezado.png>
 Package pdftex.def Info: figuras/encabezado.png  used on input line 21.
 (pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [13 <./figuras/guia2.jpg>]
-<figuras/guia4.jpg, id=214, 1150.2975pt x 1632.0975pt>
-File: figuras/guia4.jpg Graphic file (type jpg)
-<use figuras/guia4.jpg>
-Package pdftex.def Info: figuras/guia4.jpg  used on input line 25.
-(pdftex.def)             Requested size: 435.32422pt x 617.66331pt.
+ [11 <./figuras/lab2.jpg>]
+<figuras/lab4.jpg, id=250, 2052.66875pt x 2926.935pt>
+File: figuras/lab4.jpg Graphic file (type jpg)
+<use figuras/lab4.jpg>
+Package pdftex.def Info: figuras/lab4.jpg  used on input line 25.
+(pdftex.def)             Requested size: 435.32422pt x 620.70378pt.
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 28.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+ [12 <./figuras/lab3.jpg>]
+<figuras/lab5.jpg, id=257, 2138.99126pt x 2996.19376pt>
+File: figuras/lab5.jpg Graphic file (type jpg)
+<use figuras/lab5.jpg>
+Package pdftex.def Info: figuras/lab5.jpg  used on input line 32.
+(pdftex.def)             Requested size: 435.32422pt x 609.74333pt.
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 35.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+ [13 <./figuras/lab4.jpg>]
+<figuras/lab6.jpg, id=263, 2114.90125pt x 2979.13pt>
+File: figuras/lab6.jpg Graphic file (type jpg)
+<use figuras/lab6.jpg>
+Package pdftex.def Info: figuras/lab6.jpg  used on input line 39.
+(pdftex.def)             Requested size: 435.32422pt x 613.18034pt.
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 42.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+ [14 <./figuras/lab5.jpg>]
+<figuras/lab7.jpg, id=269, 2160.07pt x 3017.2725pt>
+File: figuras/lab7.jpg Graphic file (type jpg)
+<use figuras/lab7.jpg>
+Package pdftex.def Info: figuras/lab7.jpg  used on input line 46.
+(pdftex.def)             Requested size: 435.32422pt x 608.0478pt.
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 49.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+ [15 <./figuras/lab6.jpg>]
+<figuras/lab8.jpg, id=275, 2069.7325pt x 2903.84875pt>
+File: figuras/lab8.jpg Graphic file (type jpg)
+<use figuras/lab8.jpg>
+Package pdftex.def Info: figuras/lab8.jpg  used on input line 53.
+(pdftex.def)             Requested size: 435.32422pt x 610.75674pt.
+File: figuras/encabezado.png Graphic file (type png)
+<use figuras/encabezado.png>
+Package pdftex.def Info: figuras/encabezado.png  used on input line 56.
+(pdftex.def)             Requested size: 159.9961pt x 32.0pt.
+ [16 <./figuras/lab7.jpg>]
+<figuras/lab9.jpg, id=281, 2122.93124pt x 2975.115pt>
+File: figuras/lab9.jpg Graphic file (type jpg)
+<use figuras/lab9.jpg>
+Package pdftex.def Info: figuras/lab9.jpg  used on input line 60.
+(pdftex.def)             Requested size: 435.32422pt x 610.03873pt.
 )
 File: figuras/encabezado.png Graphic file (type png)
 <use figuras/encabezado.png>
 Package pdftex.def Info: figuras/encabezado.png  used on input line 82.
 (pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [14 <./figuras/guia3.jpg>]
+ [17 <./figuras/lab8.jpg>]
 File: figuras/encabezado.png Graphic file (type png)
 <use figuras/encabezado.png>
-Package pdftex.def Info: figuras/encabezado.png  used on input line 85.
+Package pdftex.def Info: figuras/encabezado.png  used on input line 84.
 (pdftex.def)             Requested size: 159.9961pt x 32.0pt.
- [15 <./figuras/guia4.jpg>] (c:\Users\saulc\OneDrive\Escritorio\Informe_de_Laboratorio_vitual_Saul_Cando\buid\main.aux
+ [18 <./figuras/lab9.jpg>] (c:\Users\saulc\OneDrive\Escritorio\Informe_de_Laboratorio_vitual_Saul_Cando\buid\main.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -1359,20 +1418,20 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: B367A9D1FB61ACA5B4A5EBE67C2CE6E3;4540.
+(rerunfilecheck)             Checksum: 51F6C6F1BE5028E5DF5F74D6091BBA3E;5839.
  ) 
 Here is how much of TeX's memory you used:
- 40620 strings out of 467690
- 826962 string characters out of 5425033
- 1200618 words of memory out of 5000000
- 69005 multiletter control sequences out of 15000+600000
- 697900 words of font info for 100 fonts, out of 8000000 for 9000
+ 40759 strings out of 467690
+ 829539 string characters out of 5425033
+ 1201116 words of memory out of 5000000
+ 69126 multiletter control sequences out of 15000+600000
+ 714284 words of font info for 135 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 121i,18n,124p,1096b,1276s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/NewPXMI.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/NewPXMI_gnu.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/pxmiaX.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/pxsys.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newtx/txexs.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/zplb.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/zplr.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/zplri.pfb>
-Output written on c:\Users\saulc\OneDrive\Escritorio\Informe_de_Laboratorio_vitual_Saul_Cando\buid\main.pdf (16 pages, 2623045 bytes).
+ 121i,18n,124p,881b,1206s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\saulc\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm0900.pk><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/NewPXMI.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/NewPXMI_gnu.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/pxmiaX.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/pxsys.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/txfonts/t1xtt.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newtx/txexs.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/zplb.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/zplr.pfb><C:/Users/saulc/AppData/Roaming/MiKTeX/fonts/type1/public/newpx/zplri.pfb>
+Output written on c:\Users\saulc\OneDrive\Escritorio\Informe_de_Laboratorio_vitual_Saul_Cando\buid\main.pdf (19 pages, 24374873 bytes).
 PDF statistics:
- 284 PDF objects out of 1000 (max. 8388607)
- 57 named destinations out of 1000 (max. 500000)
- 284 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 362 PDF objects out of 1000 (max. 8388607)
+ 72 named destinations out of 1000 (max. 500000)
+ 357 words of extra memory for PDF output out of 10000 (max. 10000000)
 

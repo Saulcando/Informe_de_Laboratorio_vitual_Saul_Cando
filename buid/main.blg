@@ -17,42 +17,42 @@ Database file #1: referencias.bib
 apacite.bst [2013/07/21 v6.03 APA bibliography style]
 You've used 3 entries,
             6951 wiz_defined-function locations,
-            1285 strings with 10999 characters,
-and the built_in function-call counts, 5294 in all, are:
-= -- 682
-> -- 47
-< -- 205
-+ -- 244
+            1286 strings with 11317 characters,
+and the built_in function-call counts, 4780 in all, are:
+= -- 581
+> -- 39
+< -- 208
++ -- 197
 - -- 6
-* -- 295
-:= -- 912
+* -- 284
+:= -- 877
 add.period$ -- 12
 call.type$ -- 3
 change.case$ -- 51
 chr.to.int$ -- 0
 cite$ -- 6
-duplicate$ -- 159
-empty$ -- 227
-format.name$ -- 80
-if$ -- 1057
+duplicate$ -- 114
+empty$ -- 219
+format.name$ -- 60
+if$ -- 937
 int.to.chr$ -- 0
 int.to.str$ -- 9
 missing$ -- 0
 newline$ -- 79
 num.names$ -- 24
-pop$ -- 150
+pop$ -- 208
 preamble$ -- 1
 purify$ -- 12
 quote$ -- 0
-skip$ -- 309
+skip$ -- 223
 stack$ -- 0
-substring$ -- 278
-swap$ -- 74
+substring$ -- 213
+swap$ -- 57
 text.length$ -- 6
 text.prefix$ -- 0
 top$ -- 1
 type$ -- 240
 warning$ -- 0
-while$ -- 26
+while$ -- 22
 width$ -- 0
-write$ -- 99
+write$ -- 91

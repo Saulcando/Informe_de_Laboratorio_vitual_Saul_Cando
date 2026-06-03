@@ -1,49 +1,41 @@
-El estudio de la dinámica de fluidos constituye un pilar fundamental dentro de la física y la ingeniería, ya que permite comprender el comportamiento de líquidos y gases en diferentes condiciones. Uno de los principios más relevantes en este campo es el \textbf{Teorema de Torricelli}, formulado en el siglo XVII, el cual establece que la velocidad de salida de un fluido a través de un orificio depende directamente de la altura de la columna de líquido situada sobre dicho orificio.  
+El péndulo simple es un sistema físico que permite estudiar de manera práctica el movimiento oscilatorio y la influencia de la gravedad. A través de su análisis es posible comprender cómo la longitud del hilo afecta el período de oscilación y verificar los principios del Movimiento Armónico Simple.
 
-Este teorema se deriva de la aplicación de la \textbf{ecuación de Bernoulli} y del principio de conservación de la energía, considerando un fluido ideal en régimen estacionario. En términos prácticos, el Teorema de Torricelli explica cómo la energía potencial gravitatoria del líquido se transforma en energía cinética al momento de su descarga.  
-
-La importancia de este principio radica en sus múltiples aplicaciones en la vida cotidiana y en la ingeniería: desde el diseño de tanques de almacenamiento y sistemas hidráulicos, hasta la comprensión de fenómenos naturales como el flujo de agua en ríos o manantiales. Además, su estudio experimental en el laboratorio permite a los estudiantes consolidar conceptos teóricos de hidrodinámica, desarrollar habilidades en la toma de datos y análisis de errores, y establecer conexiones entre la teoría y la práctica.  
-
-En este contexto, el presente informe busca comprobar experimentalmente la validez del Teorema de Torricelli, analizando la relación entre la altura de la columna de líquido y la velocidad de salida del fluido, así como la concordancia entre los resultados teóricos y experimentales.
-
+En esta práctica se realizaron mediciones del tiempo de oscilación para diferentes longitudes del péndulo, además de evaluar la influencia de la masa y la amplitud inicial. Los datos obtenidos fueron analizados para determinar la relación entre la longitud y el período de oscilación, así como para calcular experimentalmente la aceleración de la gravedad y comparar los resultados con los valores teóricos.
 \subsection{Contexto del problema}
-
-\subsubsection{Pregunta fundamental}
-\begin{itemize}
-    \item ¿Cómo influye la altura de la columna de líquido en la velocidad de salida del fluido según el Teorema de Torricelli?
-\end{itemize}
-
-\subsubsection{Cuestiones problemáticas}
-
-\begin{itemize}
-    \item ¿Qué sucede con la velocidad de salida del líquido cuando disminuye la altura del fluido en el recipiente?
-    \item ¿Por qué la velocidad de salida del líquido es mayor cuando el orificio se encuentra más profundo?
-    \item ¿Cómo se relaciona el Teorema de Torricelli con la conservación de la energía en los fluidos?
-\end{itemize}
-
+    \subsubsection{Pregunta fundamental}
+        \begin{itemize}
+            \item ¿Cómo influye la longitud del péndulo simple en el período de oscilación?
+        \end{itemize}
+    \subsubsection{Cuestiones problemáticas}
+    \begin{itemize}
+        \item ¿La masa del péndulo afecta su período de oscilación?
+        \item ¿Qué pasaría con el movimiento del péndulo si se realizara en la Luna? ¿Y si se realizara bajo el agua?
+        \item Si dos péndulos de diferentes longitudes oscilan al mismo tiempo, ¿cuál completa más oscilaciones en un mismo intervalo de tiempo? ¿Por qué?
+    \end{itemize}
 \subsection{Fundamentación teórica}
+El péndulo simple es un sistema físico ideal compuesto por una masa puntual suspendida de un hilo inextensible y de masa despreciable, el cual oscila bajo la acción de la gravedad. Cuando el ángulo de oscilación es pequeño, el movimiento puede aproximarse a un Movimiento Armónico Simple (MAS), debido a que la fuerza restauradora es proporcional al desplazamiento angular \cite{corchete2018,ehu2024}.
 
-El \textbf{Teorema de Torricelli} establece que la velocidad de salida de un fluido por un orificio en un recipiente depende de la altura de la columna de líquido sobre dicho orificio, y se expresa mediante la ecuación:
+El período de oscilación ($T$) se define como el tiempo que tarda el péndulo en completar una oscilación completa. Para pequeñas amplitudes, el período depende únicamente de la longitud del péndulo ($L$) y de la aceleración de la gravedad ($g$), y se expresa mediante la siguiente ecuación:
 
-\[
-v = \sqrt{2gh}
-\]
+\begin{equation*}
+T = 2\pi \sqrt{\frac{L}{g}}
+\end{equation*}
 
-donde $v$ es la velocidad de salida, $g$ la aceleración de la gravedad y $h$ la altura del fluido. Este principio se deriva de la \textbf{ecuación de Bernoulli}, aplicada a fluidos ideales en condiciones de flujo estacionario \cite{fox2015}.
+Esta relación indica que el período aumenta al incrementar la longitud del péndulo y que es independiente de la masa suspendida \cite{uneg2017,corchete2018}.
 
-Desde el punto de vista de la \textbf{mecánica de fluidos}, el teorema refleja la conversión de energía potencial gravitatoria en energía cinética. A mayor altura de la columna de líquido, mayor será la presión hidrostática ejercida sobre el orificio, lo que se traduce en una mayor velocidad de salida \cite{cengel2018}. Este fenómeno es fundamental para comprender procesos como el vaciado de tanques, el diseño de sistemas hidráulicos y la dinámica de fluidos en ingeniería.
+A partir de la ecuación anterior es posible determinar experimentalmente la aceleración de la gravedad despejando la variable $g$:
 
-En el ámbito de la \textbf{física general}, el Teorema de Torricelli constituye una aplicación directa del principio de conservación de la energía. La energía potencial del fluido, asociada a su altura, se transforma en energía cinética al salir del recipiente. Este comportamiento se encuentra descrito en los fundamentos de la hidrodinámica y es consistente con los modelos de la mecánica clásica \cite{serway2014}.
+\begin{equation*}
+g = \frac{4\pi^2L}{T^2}
+\end{equation*}
 
-En conclusión, el Teorema de Torricelli no solo valida experimentalmente la relación entre altura y velocidad de salida de un fluido, sino que también conecta conceptos de presión, energía y dinámica de fluidos, siendo una herramienta esencial en la enseñanza y aplicación de la mecánica de fluidos.
+En esta práctica experimental se midió el período de oscilación para diferentes longitudes del péndulo con el objetivo de determinar el valor experimental de la aceleración de la gravedad y analizar la relación existente entre la longitud del péndulo y su período de oscilación. Los resultados obtenidos permiten comparar el valor experimental con el valor teórico de la gravedad terrestre, aproximadamente $9.81\,m/s^2$ \cite{corchete2018,ehu2024}.
 
 \subsection{Justificación del experimento}
-
-La realización de esta práctica experimental resulta fundamental para consolidar los conceptos teóricos de estática de fluidos estudiados en el aula. Al manipular directamente un manómetro de tubo en U y registrar las variaciones de altura del fluido, se desarrollan competencias prácticas en la toma de mediciones, el control de variables y el procesamiento de datos experimentales. Además, la distinción entre presión manométrica y absoluta tiene aplicaciones directas en áreas como la ingeniería mecánica, los sistemas de climatización, la instrumentación médica y la meteorología. Comprender cómo un principio hidrostático tan básico permite cuantificar presiones en sistemas reales fortalece el pensamiento científico y proporciona una base sólida para el análisis de fenómenos físicos más complejos.
-
+El estudio del péndulo simple permite comprender los principios fundamentales del movimiento armónico simple y la influencia de la gravedad sobre los cuerpos oscilantes. Mediante esta práctica experimental es posible analizar la relación entre la longitud del péndulo y su período de oscilación, así como verificar experimentalmente las ecuaciones teóricas que describen su comportamiento. Además, el experimento constituye una herramienta didáctica para fortalecer las habilidades de medición, análisis de datos e interpretación de fenómenos físicos.
 \subsection{Objetivo}
-\begin{itemize}
-    \item Medir la velocidad de salida del agua desde diferentes alturas del líquido en un recipiente con orificio lateral.
-    \item Comparar los resultados experimentales con los valores teóricos obtenidos por el modelo de Torricelli.
-    \item Identificar y analizar fuentes de error en la experimentación de dinámica de fluidos.
-\end{itemize}
+    \begin{itemize}
+        \item Determinar experimentalmente la relación funcional
+    entre el periodo de oscilación y la longitud del péndulo,
+    verificando la fórmula teórica $T = 2\pi \sqrt{\frac{L}{g}}$.
+    \end{itemize}

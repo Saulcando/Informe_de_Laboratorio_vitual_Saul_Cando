@@ -1,82 +1,88 @@
 \begin{thebibliography}{}
 
 \bibitem [\protect \citeauthoryear {%
-Fox%
-, McDonald%
-\BCBL {}\ \BBA {} Pritchard%
+Corchete%
 }{%
-Fox%
-\ \protect \BOthers {.}}{%
-{\protect \APACyear {2015}}%
-}]{%
-fox2015}
-\APACinsertmetastar {%
-fox2015}%
-\begin{APACrefauthors}%
-Fox, R\BPBI W.%
-, McDonald, A\BPBI T.%
-\BCBL {}\ \BBA {} Pritchard, P\BPBI J.%
-\end{APACrefauthors}%
-\unskip\
-\newblock
-\APACrefYear{2015}.
-\newblock
-\APACrefbtitle {Introducción a la mecánica de fluidos} {Introducción a la
-  mecánica de fluidos}.
-\newblock
-\APACaddressPublisher{México}{Wiley}.
-\PrintBackRefs{\CurrentBib}
-
-\bibitem [\protect \citeauthoryear {%
-Serway%
-\ \BBA {} Jewett%
-}{%
-Serway%
-\ \BBA {} Jewett%
-}{%
-{\protect \APACyear {2014}}%
-}]{%
-serway2014}
-\APACinsertmetastar {%
-serway2014}%
-\begin{APACrefauthors}%
-Serway, R\BPBI A.%
-\BCBT {}\ \BBA {} Jewett, J\BPBI W.%
-\end{APACrefauthors}%
-\unskip\
-\newblock
-\APACrefYear{2014}.
-\newblock
-\APACrefbtitle {Física para ciencias e ingeniería} {Física para ciencias e
-  ingeniería}.
-\newblock
-\APACaddressPublisher{México}{Cengage Learning}.
-\PrintBackRefs{\CurrentBib}
-
-\bibitem [\protect \citeauthoryear {%
-Çengel%
-\ \BBA {} Cimbala%
-}{%
-Çengel%
-\ \BBA {} Cimbala%
+Corchete%
 }{%
 {\protect \APACyear {2018}}%
 }]{%
-cengel2018}
+corchete2018}
 \APACinsertmetastar {%
-cengel2018}%
+corchete2018}%
 \begin{APACrefauthors}%
-Çengel, Y\BPBI A.%
-\BCBT {}\ \BBA {} Cimbala, J\BPBI M.%
+Corchete, V.%
 \end{APACrefauthors}%
 \unskip\
 \newblock
-\APACrefYear{2018}.
+\APACrefYearMonthDay{2018}{}{}.
 \newblock
-\APACrefbtitle {Mecánica de fluidos: fundamentos y aplicaciones} {Mecánica de
-  fluidos: fundamentos y aplicaciones}.
+\APACrefbtitle {Péndulo simple. Determinación de la aceleración de la
+  gravedad.} {Péndulo simple. determinación de la aceleración de la
+  gravedad.}
 \newblock
-\APACaddressPublisher{Ciudad de México}{McGraw-Hill}.
+\begin{APACrefURL}
+  \url{https://www.researchgate.net/publication/325578776_PENDULO_SIMPLE_DETERMINACION_DE_LA_ACELERACION_DE_LA_GRAVEDAD}
+  \end{APACrefURL}
+\newblock
+\APACrefnote{Consultado el 1 de junio de 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+del País~Vasco%
+}{%
+del País~Vasco%
+}{%
+{\protect \APACyear {2024}}%
+}]{%
+ehu2024}
+\APACinsertmetastar {%
+ehu2024}%
+\begin{APACrefauthors}%
+del País~Vasco, U.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+\APACrefbtitle {El péndulo simple.} {El péndulo simple.}
+\newblock
+\begin{APACrefURL}
+  \url{https://www.sc.ehu.es/sbweb/fisica/dinamica/trabajo/pendulo/pendulo.htm}
+  \end{APACrefURL}
+\newblock
+\APACrefnote{Consultado el 1 de junio de 2026}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hernández%
+, Moncada%
+\BCBL {}\ \BBA {} González%
+}{%
+Hernández%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2017}}%
+}]{%
+uneg2017}
+\APACinsertmetastar {%
+uneg2017}%
+\begin{APACrefauthors}%
+Hernández, A.%
+, Moncada, L.%
+\BCBL {}\ \BBA {} González, E.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+\APACrefbtitle {Péndulo simple. Manual de prácticas de laboratorio de
+  física.} {Péndulo simple. manual de prácticas de laboratorio de física.}
+\newblock
+\begin{APACrefURL}
+  \url{https://moodle.uneg.edu.ve/pluginfile.php/143385/mod_resource/content/1/Lab%206%20pendulo%20simple.pdf}
+  \end{APACrefURL}
+\newblock
+\APACrefnote{Consultado el 1 de junio de 2026}
 \PrintBackRefs{\CurrentBib}
 
 \end{thebibliography}

@@ -1,387 +1,195 @@
-Los ensayos realizados confirmaron la relación directa entre la altura de la columna de líquido y la velocidad de salida del fluido. A medida que la altura disminuyó, la velocidad experimental también se redujo, mostrando una concordancia significativa con los valores teóricos calculados mediante el Teorema de Torricelli.  
-
-Los errores porcentuales registrados oscilaron entre $0.00\%$ y $3.72\%$, lo que evidencia un alto nivel de precisión en el experimento. En particular, el ensayo con $h = 0.12 \, m$ presentó una coincidencia exacta entre la velocidad teórica y la experimental, mientras que las pequeñas discrepancias en otros ensayos se atribuyen a factores como turbulencia, contracción de la vena líquida y errores de medición manual.
-
+Los resultados obtenidos muestran que el período de oscilación aumenta conforme se incrementa la longitud del péndulo. Además, se observó que la masa tiene una influencia mínima sobre el período y que para amplitudes pequeñas las variaciones del período son poco significativas. Los datos experimentales permitieron calcular la aceleración de la gravedad y compararla con el valor teórico.
 \subsection{Tablas de datos}
+    \begin{table}[H]
+    \centering
+    \caption{Datos obtenidos para la medición del periodo del péndulo}
+    \label{tab:pendulo_longitud}
+    \resizebox{\columnwidth}{!}{ % <-- ajusta al ancho de UNA columna
+    \begin{tabular}{|c|c|c|c|}
+    \hline
+    \textbf{Longitud del péndulo [m]} & \textbf{Tiempo para 10 oscilaciones [s]} & \textbf{Periodo (T = t/10) [s]} & \textbf{T$^{2}$ [s$^{2}$]} \\
+    \hline
+    0,2 & 9,29 & 0,929 & 0,863 \\
+    \hline
+    0,3 & 10,55 & 1,055 & 1,113 \\
+    \hline
+    0,4 & 12,50 & 1,250 & 1,562 \\
+    \hline
+    0,5 & 14,23 & 1,423 & 2,024 \\
+    \hline
+    0,6 & 15,30 & 1,530 & 2,340 \\
+    \hline
+    \end{tabular}
+    }
+    \end{table}
+    \begin{table}[H]
+    \centering
+    \caption{Influencia de la masa en el periodo del péndulo}
+    \label{tab:pendulo_masa}
+    \resizebox{\columnwidth}{!}{%
+    \begin{tabular}{|c|c|c|c|}
+    \hline
+    \textbf{Masa [g]} & \textbf{Longitud del péndulo [cm]} & \textbf{Tiempo para 10 oscilaciones [s]} & \textbf{Periodo (T = t/10) [s]} \\
+    \hline
+    57,2 & 30 & 11,38 & 1,138 \\
+    \hline
+    130,79 & 30 & 11,48 & 1,148 \\
+    \hline
+    67,49 & 30 & 11,02 & 1,102 \\
+    \hline
+    95,59 & 30 & 11,15 & 1,115 \\
+    \hline
+    \end{tabular}
+    }
+    \end{table}
+    \begin{table}[H]
+    \centering
+    \caption{Relación entre la amplitud inicial y el periodo del péndulo}
+    \label{tab:pendulo_amplitud}
+    \resizebox{\columnwidth}{!}{%
+    \begin{tabular}{|c|c|c|c|}
+    \hline
+    \textbf{Amplitud inicial [°]} & \textbf{Longitud del péndulo [cm]} & \textbf{Tiempo para 10 oscilaciones [s]} & \textbf{Periodo (T = t/10) [s]} \\
+    \hline
+    10 & 30 & 11,23 & 1,123 \\
+    \hline
+    20 & 30 & 11,39 & 1,139 \\
+    \hline
+    30 & 30 & 11,52 & 1,152 \\
+    \hline
+    40 & 30 & 11,62 & 1,162 \\
+    \hline
+    \end{tabular}
+    }
+    \end{table}
+\subsection{Gráficos}
+    \begin{center}
+        \textbf{Tabla de datos para la figura 2}
+        \begin{tabular}{c c}
+            \hline
+            Longitud ($L$) (m) & Período ($T$) (s) \\
+            \hline
+            0,20 & 0,929 \\
+            0,30 & 1,055 \\
+            0,40 & 1,250 \\
+            0,50 & 1,423 \\
+            0,60 & 1,530 \\
+            \hline
+        \end{tabular}
+    \end{center}
+    \begin{figure}[H]
+    \caption{Relación entre el periodo y la longitud del objeto en movimiento.}
+        \centering
+        \includegraphics[width=0.7\linewidth]{figuras/grafica1.png}
+        \label{fig:grafica1}
+        \begin{flushleft}
+            \small \textit{Nota}. Gráfica que muestra la relación entre el periodo de oscilación y la longitud del péndulo, evidenciando una tendencia creciente conforme aumenta la longitud.
+        \end{flushleft}
+    \end{figure}
 
-\begin{table}[H]
-\centering
-\caption{Datos del experimento}
-\scriptsize
-\renewcommand{\arraystretch}{1.2}
-
-\resizebox{\columnwidth}{!}{%
-
-\begin{tabular}{|c|c|c|c|c|c|c|c|}
-\hline
-
-\textbf{No.} & h(m) & V($m^3$) & t(s) & A($m^2$) & $v_{\text{exp}}(\frac{m}{s})$ & $v_{\text{teo}}(\frac{m}{s})$ & Error \\
-
-\hline
-
-1 & 0.18 & $4.2x10^{-5}$ & 3.15 & $7.07x10^{-6}$ & 1.89 & 1.88 & 0.54 \\
-\hline
-2 & 0.15 & $5.3x10^{-5}$  & 4.33 & $7.07x10^{-6}$ & 1.73 & 1.72 & 0.58 \\
-\hline
-3 & 0.12 & $4.2x10^{-5}$  & 3.88 & $7.07x10^{-6}$ & 1.53 & 1.53 & 0 \\
-\hline
-4 & 0.09 & $3.8x10^{-5}$ & 4.05 & $7.07x10^{-6}$ & 1.33 & 1.33 & 0 \\
-\hline
-5 & 0.06 & $2.5x10^{-5}$ & 3.25 & $7.07x10^{-6}$ & 1.09 & 1.08 & 0.93 \\
-\hline
-
-\end{tabular}%
-}
-
-\end{table}
+    \begin{center}
+        \textbf{Tabla de datos para la figura 3}
+        \begin{tabular}{c c}
+            \hline
+            Longitud ($L$) (m) & Período al cuadrado ($T^2$) (s$^2$) \\
+            \hline
+            0.20 & 0.863 \\
+            0.30 & 1.113 \\
+            0.40 & 1.562 \\
+            0.50 & 2.024 \\
+            0.60 & 2.340 \\
+            \hline
+        \end{tabular}
+    \end{center}
+    \begin{figure}[H]
+    \caption{Relación entre el periodo al cuadrado ($T^2$) (s$^2$) y Longitud ($L$) (m).}
+        \centering
+        \includegraphics[width=0.7\linewidth]{figuras/grafica2.png}
+        \label{fig:grafica2}
+        \begin{flushleft}
+            \small \textit{Nota}. Gráfica que muestra la relación entre el período al cuadrado (T²) y la longitud del péndulo (L), evidenciando una tendencia lineal que permite determinar experimentalmente la aceleración de la gravedad.
+        \end{flushleft}
+    \end{figure}
+    
 \subsection{Cálculos}
-    \begin{itemize}
-        \item Velocidad experimental:
-        \[
-        v_{exp} = \frac{V}{A \cdot t}
-        \]
-
-        \item Velocidad teórica:
-        \[
-        v_{teo} = \sqrt{2gh}
-        \]
-
-        \item Error porcentual:
-        \[
-        \% \, \text{error} =
-        \frac{|v_{exp} - v_{teo}|}{v_{teo}} \times 100
-        \]
-    \end{itemize}
-\subsection*{Ensayo 1: Altura $h = 0.18$ m}
-
-\textbf{Velocidad experimental}
-
-\[
-v_{exp} = \frac{V}{A \cdot t}
-\]
-
-\[
-v_{exp} =
-\frac{4.2 \times 10^{-5} \, \text{m}^3}
-{(7.07 \times 10^{-6} \, \text{m}^2)(3.05 \, \text{s})}
-\]
-
-\[
-v_{exp} =
-\frac{4.2 \times 10^{-5} \, \text{m}^3}
-{2.156 \times 10^{-5} \, \text{m}^2 \cdot \text{s}}
-\]
-
-\[
-\boxed{v_{exp} = 1.95 \, \text{m/s}}
-\]
-
-
-\textbf{Velocidad teórica}
-
-\[
-v_{teo} = \sqrt{2gh}
-\]
-
-\[
-v_{teo} =
-\sqrt{2(9.8 \, \text{m/s}^2)(0.18 \, \text{m})}
-\]
-
-\[
-v_{teo} =
-\sqrt{3.528 \, \text{m}^2/\text{s}^2}
-\]
-
-\[
-\boxed{v_{teo} = 1.88 \, \text{m/s}}
-\]
-
-
-\textbf{Error porcentual}
-
-\[
-\% \, \text{error} =
-\frac{|1.95 - 1.88|}{1.88} \times 100
-\]
-
-\[
-\% \, \text{error} =
-\frac{0.07}{1.88} \times 100
-\]
-
-\[
-\boxed{\% \, \text{error} = 3.72\%}
-\]
-
-
-
-% ------------------------
-% Ensayo 2
-% ------------------------
-
-\subsection*{Ensayo 2: Altura $h = 0.15$ m}
-
-\textbf{Velocidad experimental}
-
-\[
-v_{exp} = \frac{V}{A \cdot t}
-\]
-
-\[
-v_{exp} =
-\frac{5.3 \times 10^{-5} \, \text{m}^3}
-{(7.07 \times 10^{-6} \, \text{m}^2)(4.33 \, \text{s})}
-\]
-
-\[
-v_{exp} =
-\frac{5.3 \times 10^{-5} \, \text{m}^3}
-{3.061 \times 10^{-5} \, \text{m}^2 \cdot \text{s}}
-\]
-
-\[
-\boxed{v_{exp} = 1.73 \, \text{m/s}}
-\]
-
-
-\textbf{Velocidad teórica}
-
-\[
-v_{teo} = \sqrt{2gh}
-\]
-
-\[
-v_{teo} =
-\sqrt{2(9.8 \, \text{m/s}^2)(0.15 \, \text{m})}
-\]
-
-\[
-v_{teo} =
-\sqrt{2.94 \, \text{m}^2/\text{s}^2}
-\]
-
-\[
-\boxed{v_{teo} = 1.72 \, \text{m/s}}
-\]
-
-
-\textbf{Error porcentual}
-
-\[
-\% \, \text{error} =
-\frac{|1.73 - 1.72|}{1.72} \times 100
-\]
-
-\[
-\% \, \text{error} =
-\frac{0.01}{1.72} \times 100
-\]
-
-\[
-\boxed{\% \, \text{error} = 0.57\%}
-\]
-
-
-
-% ------------------------
-% Ensayo 3
-% ------------------------
-
-\subsection*{Ensayo 3: Altura $h = 0.12$ m}
-
-\textbf{Velocidad experimental}
-
-\[
-v_{exp} = \frac{V}{A \cdot t}
-\]
-
-\[
-v_{exp} =
-\frac{4.2 \times 10^{-5} \, \text{m}^3}
-{(7.07 \times 10^{-6} \, \text{m}^2)(3.88 \, \text{s})}
-\]
-
-\[
-v_{exp} =
-\frac{4.2 \times 10^{-5} \, \text{m}^3}
-{2.743 \times 10^{-5} \, \text{m}^2 \cdot \text{s}}
-\]
-
-\[
-\boxed{v_{exp} = 1.53 \, \text{m/s}}
-\]
-
-
-\textbf{Velocidad teórica}
-
-\[
-v_{teo} = \sqrt{2gh}
-\]
-
-\[
-v_{teo} =
-\sqrt{2(9.8 \, \text{m/s}^2)(0.12 \, \text{m})}
-\]
-
-\[
-v_{teo} =
-\sqrt{2.352 \, \text{m}^2/\text{s}^2}
-\]
-
-\[
-\boxed{v_{teo} = 1.53 \, \text{m/s}}
-\]
-
-
-\textbf{Error porcentual}
-
-\[
-\% \, \text{error} =
-\frac{|1.53 - 1.53|}{1.53} \times 100
-\]
-
-\[
-\% \, \text{error} =
-\frac{0}{1.53} \times 100
-\]
-
-\[
-\boxed{\% \, \text{error} = 0\%}
-\]
-
-
-
-% ------------------------
-% Ensayo 4
-% ------------------------
-
-\subsection*{Ensayo 4: Altura $h = 0.09$ m}
-
-\textbf{Velocidad experimental}
-
-\[
-v_{exp} = \frac{V}{A \cdot t}
-\]
-
-\[
-v_{exp} =
-\frac{3.8 \times 10^{-5} \, \text{m}^3}
-{(7.07 \times 10^{-6} \, \text{m}^2)(4.38 \, \text{s})}
-\]
-
-\[
-v_{exp} =
-\frac{3.8 \times 10^{-5} \, \text{m}^3}
-{3.097 \times 10^{-5} \, \text{m}^2 \cdot \text{s}}
-\]
-
-\[
-\boxed{v_{exp} = 1.30 \, \text{m/s}}
-\]
-
-
-\textbf{Velocidad teórica}
-
-\[
-v_{teo} = \sqrt{2gh}
-\]
-
-\[
-v_{teo} =
-\sqrt{2(9.8 \, \text{m/s}^2)(0.09 \, \text{m})}
-\]
-
-\[
-v_{teo} =
-\sqrt{1.764 \, \text{m}^2/\text{s}^2}
-\]
-
-\[
-\boxed{v_{teo} = 1.33 \, \text{m/s}}
-\]
-
-
-\textbf{Error porcentual}
-
-\[
-\% \, \text{error} =
-\frac{|1.30 - 1.33|}{1.33} \times 100
-\]
-
-\[
-\% \, \text{error} =
-\frac{0.03}{1.33} \times 100
-\]
-
-\[
-\boxed{\% \, \text{error} = 2.3\%}
-\]
-
-
-
-% ------------------------
-% Ensayo 5
-% ------------------------
-
-\subsection*{Ensayo 5: Altura $h = 0.06$ m}
-
-\textbf{Velocidad experimental}
-
-\[
-v_{exp} = \frac{V}{A \cdot t}
-\]
-
-\[
-v_{exp} =
-\frac{2.5 \times 10^{-5} \, \text{m}^3}
-{(7.07 \times 10^{-6} \, \text{m}^2)(3.05 \, \text{s})}
-\]
-
-\[
-v_{exp} =
-\frac{2.5 \times 10^{-5} \, \text{m}^3}
-{2.156 \times 10^{-5} \, \text{m}^2 \cdot \text{s}}
-\]
-
-\[
-\boxed{v_{exp} = 1.15 \, \text{m/s}}
-\]
-
-
-\textbf{Velocidad teórica}
-
-\[
-v_{teo} = \sqrt{2gh}
-\]
-
-\[
-v_{teo} =
-\sqrt{2(9.8 \, \text{m/s}^2)(0.06 \, \text{m})}
-\]
-
-\[
-v_{teo} =
-\sqrt{1.176 \, \text{m}^2/\text{s}^2}
-\]
-
-\[
-\boxed{v_{teo} = 1.12 \, \text{m/s}}
-\]
-
-
-\textbf{Error porcentual}
-
-\[
-\% \, \text{error} =
-\frac{|1.15 - 1.12|}{1.12} \times 100
-\]
-
-\[
-\% \, \text{error} =
-\frac{0.03}{1.12} \times 100
-\]
-
-\[
-\boxed{\% \, \text{error} = 2.6\%}
-\]
+    \subsubsection{Cálculo del período de oscilación (T):}
+        \begin{equation*}
+        T = \frac{t}{N} 
+        \end{equation*}
+        \textbf{Cálculo del período (Tabla 2):}
+        $$T = \frac{9,29 \, s}{10} = 0,929 \, s$$
+        $$T = \frac{10,55 \, s}{10} = 1,055 \, s$$
+        $$T = \frac{12,50 \, s}{10} = 1,250 \, s$$
+        $$T = \frac{14,23 \, s}{10} = 1,423 \, s$$
+        $$T = \frac{15,30 \, s}{10} = 1,530 \, s$$
+        \textbf{Cálculo del período (Tabla 3):}
+        $$T = \frac{11,38 \, s}{10} = 1,138 \, s$$
+        $$T = \frac{11,48 \, s}{10} = 1,148 \, s$$
+        $$T = \frac{11,02 \, s}{10} = 1,102 \, s$$
+        $$T = \frac{11,15 \, s}{10} = 1,115 \, s$$
+        \textbf{Cálculo del período (Tabla 4):}
+        $$T = \frac{11,23 \, s}{10} = 1,123 \, s$$
+        $$T = \frac{11,39 \, s}{10} = 1,139 \, s$$
+        $$T = \frac{11,52 \, s}{10} = 1,152 \, s$$
+        $$T = \frac{11,62 \, s}{10} = 1,162 \, s$$
+
+    \subsubsection{Relación entre período y longitud:}
+        \begin{equation*}
+        T = 2\pi \sqrt{\frac{L}{g}}
+        \end{equation*}
+        \textbf{calculo de período y longitud (Tabla 2):}
+        $$T = 2\pi \sqrt{\frac{0.2 \, m}{9.81 \, m/s^2}}$$
+        $$T \approx 0,898 \, s$$
+        $$T = 2\pi \sqrt{\frac{0.3 \, m}{9.81 \, m/s^2}}$$
+        $$T \approx 1,096 \, s$$
+        $$T = 2\pi \sqrt{\frac{0.4 \, m}{9.81 \, m/s^2}}$$
+        $$T \approx 1,257 \, s$$
+        $$T = 2\pi \sqrt{\frac{0.5 \, m}{9.81 \, m/s^2}}$$
+        $$T \approx 1,423 \, s$$
+        $$T = 2\pi \sqrt{\frac{0.6 \, m}{9.81 \, m/s^2}}$$
+        $$T \approx 1,530 \, s$$
+        \textbf{Calculo de período y longitud (Tabla 3):}
+        $$T = 2\pi \sqrt{\frac{0.3 \, m}{9.81 \, m/s^2}}$$
+        $$T \approx 1,096 \, s$$
+
+        \textbf{Calculo de período y longitud (Tabla 4):}
+        $$T = 2\pi \sqrt{\frac{0.3 \, m}{9.81 \, m/s^2}}$$
+        $$T \approx 1,096 \, s$$ 
+    \subsubsection{Cálculo de \texorpdfstring{$T^2$}{T2}:}
+        \textbf{Cálculo de $T^2$ (Tabla 2):}
+        $$T^2 = (0,929 \, s)^2 = 0,863 \, s^2$$
+        $$T^2 = (1,055 \, s)^2 = 1,113 \, s^2$$
+        $$T^2 = (1,250 \, s)^2 = 1,562 \, s^2$$
+        $$T^2 = (1,423 \, s)^2 = 2,024 \, s^2$$
+        $$T^2 = (1,530 \, s)^2 = 2,340 \, s^2$$
+        \textbf{Cálculo de $T^2$ (Tabla 3):}
+        $$T^2 = (1,138 \, s)^2 = 1,295 \, s^2$$
+        $$T^2 = (1,148 \, s)^2 = 1,318 \, s^2$$
+        $$T^2 = (1,102 \, s)^2 = 1,215 \, s^2$$
+        $$T^2 = (1,115 \, s)^2 = 1,243 \, s^2$$
+        \textbf{Cálculo de $T^2$ (Tabla 4):}
+        $$T^2 = (1,123 \, s)^2 = 1,261 \, s^2$$
+        $$T^2 = (1,139 \, s)^2 = 1,297 \, s^2$$
+        $$T^2 = (1,152 \, s)^2 = 1,327 \, s^2$$
+        $$T^2 = (1,162 \, s)^2 = 1,351 \, s^2$$
+
+    \subsubsection{Comparación con el valor teórico de g:}
+        \begin{equation*}
+            T = 2\pi \sqrt{\frac{L}{g}} \implies g = \frac{4\pi^2 L}{T^2} 
+        \end{equation*}
+        \textbf{Cálculo de $g_{\text{experimental}}$ (Tabla 2):}
+        $$g = \frac{4\pi^2 \cdot 0,2 \, m}{0,863 \, s^2} \approx 9,14 \, m/s^2$$
+        $$g = \frac{4\pi^2 \cdot 0,3 \, m}{1,113 \, s^2} \approx 10.64 \, m/s^2$$
+        $$g = \frac{4\pi^2 \cdot 0,4 \, m}{1,562 \, s^2} \approx 10.10 \, m/s^2$$
+        $$g = \frac{4\pi^2 \cdot 0,5 \, m}{2,024 \, s^2} \approx 9,75 \, m/s^2$$
+        $$g = \frac{4\pi^2 \cdot 0,6 \, m}{2,340 \, s^2} \approx 10.12 \, m/s^2$$
+       \textbf{Cálculo de la gravedad experimental}
+       $$g= \frac{ 9.14\, m + 10.64\, m + 10.10\, m + 9.75\, m + 10.12\, m }{5}$$
+        \textbf{Valor promedio de $g_{\text{experimental}}$:}
+       $$g=\approx 9,95 \, m/s^2$$
+    \subsubsection{Cálculo del error porcentual:}
+    $$\text{Error \%} = \left| \frac{g_{\text{experimental}} - g_{\text{teórico}}}{g_{\text{teórico}}} \right| \times 100\%$$
+    
+    \textbf{Cálculo del error porcentual (Tabla 2):}
+    $$\text{Error \%} = \left| \frac{9,95 - 9,81}{9,81} \right| \times 100\% \approx 1,43\%$$
+   
